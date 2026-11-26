@@ -4,7 +4,7 @@
 
 Exploring AI agents, memory, and the continuity of work.
 
-**[Explore my interactive homepage ↗](https://violet-lab-20261126.rationalhedgehog16.chatgpt.site)**
+**[Explore my interactive homepage ↗](https://violet-2ai077.github.io/)**
 
 Interactive project stories and mathematical visualizations. English by default · 可切换中文。
 
